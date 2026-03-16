@@ -1,0 +1,46 @@
+--- src/index.css
++++ src/index.css
+@@ -21,11 +21,11 @@
+ }
+ 
+-/* Consistent section spacing */
+-.section {
+-        padding-top: 5rem;
+-        padding-bottom: 5rem;
+-}
+-
+-@media (max-width: 640px) {
+-        .section {
+-                padding-top: 3.5rem;
+-                padding-bottom: 3.5rem;
+-        }
+-}
+-
+-@media (min-width: 1024px) {
+-        .section {
+-                padding-top: 6rem;
+-                padding-bottom: 6rem;
+-        }
+-}
+-
+ /* Custom Component Styles */
+ @layer components {
++  /* Consistent section spacing */
++  .section {
++    padding-top: 5rem;
++    padding-bottom: 5rem;
++  }
++  @media (max-width: 640px) {
++    .section {
++      padding-top: 3.5rem;
++      padding-bottom: 3.5rem;
++    }
++  }
++  @media (min-width: 1024px) {
++    .section {
++      padding-top: 6rem;
++      padding-bottom: 6rem;
++    }
++  }
++
+   /* Primary Button - Orange gradient */

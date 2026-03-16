@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+/* Custom Base Styles */
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	scroll-behavior: smooth;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	font-family: "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+	line-height: 1.6;
+	color: #333;
+	background: linear-gradient(135deg, #fff8f0 0%, #fffbf5 100%);
+}
+
+#root {
+	width: 100%;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+/* Consistent section spacing */
+.section {
+	padding-top: 5rem;
+	padding-bottom: 5rem;
+}
+
+@media (max-width: 640px) {
+	.section {
+		padding-top: 3.5rem;
+		padding-bottom: 3.5rem;
+	}
+}
+
+@media (min-width: 1024px) {
+	.section {
+		padding-top: 6rem;
+		padding-bottom: 6rem;
+	}
+}
+
+/* Custom Component Styles */
+@layer components {
+	/* Primary Button - Orange gradient */
+	.btn-primary {
+		@apply px-8 py-3 bg-gradient-to-r from-orange-600 to-orange-700 text-white font-bold rounded-lg transition-all duration-300 shadow-lg hover:shadow-2xl hover:from-orange-700 hover:to-orange-800 transform hover:scale-105 active:scale-95 cursor-pointer border border-orange-700;
+	}
+
+	/* Secondary Button - White with orange border */
+	.btn-secondary {
+		@apply px-8 py-3 bg-white text-orange-600 border-2 border-orange-600 font-bold rounded-lg transition-all duration-300 shadow-md hover:bg-orange-50 hover:shadow-lg hover:border-orange-700 transform hover:scale-105 active:scale-95 cursor-pointer;
+	}
+
+	/* Outline Button - White borders */
+	.btn-outline {
+		@apply px-8 py-3 border-2 border-white text-white font-bold rounded-lg transition-all duration-300 hover:bg-white/20 hover:shadow-lg transform hover:scale-105 active:scale-95 cursor-pointer;
+	}
+
+	/* Small Button variant */
+	.btn-small {
+		@apply px-4 py-2 text-sm font-semibold rounded-lg transition-all duration-300 transform hover:scale-110 active:scale-95 cursor-pointer;
+	}
+
+	/* Card with better shadow and hover effects */
+	.card-base {
+		@apply bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100;
+	}
+
+	/* Section Headers */
+	.section-header {
+		@apply text-4xl md:text-5xl font-bold text-gray-900 mb-4;
+	}
+
+	.section-subtitle {
+		@apply text-lg text-gray-600 max-w-2xl mx-auto;
+	}
+
+	/* Badge styles */
+	.badge-primary {
+		@apply inline-block bg-orange-100 text-orange-700 px-4 py-2 rounded-full text-sm font-semibold border border-orange-300;
+	}
+
+	/* Gradient Text */
+	.gradient-text {
+		@apply bg-gradient-to-r from-orange-600 to-yellow-500 bg-clip-text text-transparent;
+	}
+
+	/* Input fields */
+	input[type="text"],
+	input[type="email"],
+	textarea {
+		@apply transition-all duration-200 focus:ring-2 focus:ring-orange-600 focus:border-transparent;
+	}
+}
+
+/* Smooth transitions and animations */
+@layer utilities {
+	.transition-smooth {
+		@apply transition-all duration-300 ease-in-out;
+	}
+
+	.scale-hover {
+		@apply transform hover:scale-110 transition-transform duration-300;
+	}
+
+	.shadow-smooth {
+		@apply shadow-md hover:shadow-xl transition-shadow duration-300;
+	}
+
+	/* Hero gradient background */
+	.hero-gradient {
+		@apply bg-gradient-to-br from-orange-50 via-white to-yellow-50;
+	}
+
+	/* Card gradient background */
+	.card-gradient {
+		@apply bg-gradient-to-br from-orange-100 to-yellow-100;
+	}
+}

@@ -1,0 +1,22 @@
+--- index.css
++++ index.css
+@@ -1,13 +1,11 @@
+ @import "tailwindcss";
++@config "../tailwind.config.js";
+ 
+-/* Custom Base Styles */
+-* {
+-        box-sizing: border-box;
+-        margin: 0;
+-        padding: 0;
+-}
+-
+-html {
++@layer base {
++  * {
++    box-sizing: border-box;
++  }
++  html {
+         scroll-behavior: smooth;
+         font-synthesis: none;
+         text-rendering: optimizeLegibility;
