@@ -6,10 +6,10 @@ export default function AboutSection() {
           {/* Left Content */}
           <div>
             <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
-              About <span className="text-orange-600">Teertham</span>
+              About <span className="text-orange-600">Pooja Elegance</span>
             </h2>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-              At Teertham, we believe in bringing divine blessings right to your doorstep. We are dedicated to providing authentic, Vedic puja experiences performed by verified and highly experienced pandits.
+              At Pooja Elegance, we believe in bringing divine blessings right to your doorstep. We are dedicated to providing authentic, Vedic puja experiences performed by verified and highly experienced pandits.
             </p>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
               Our mission is to make spiritual practices accessible, transparent, and hassle-free. From arranging premium quality samagri to matching you with the right priests, we manage every detail so you can focus entirely on your devotion and peace of mind.

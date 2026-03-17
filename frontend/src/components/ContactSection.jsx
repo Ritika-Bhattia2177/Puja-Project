@@ -22,19 +22,19 @@ export default function ContactSection() {
             <div className="bg-white p-6 rounded-2xl shadow-md border-t-4 border-orange-600 hover:shadow-lg transition-all transform hover:-translate-y-1">
               <span className="text-4xl mb-4 block">📍</span>
               <h4 className="font-bold text-gray-900 text-xl mb-2">Head Office</h4>
-              <p className="text-gray-600 leading-relaxed">Teertham Spiritual Services<br/>Pan India Service Location</p>
+              <p className="text-gray-600 leading-relaxed">Pooja Elegance Spiritual Services<br/>Pan India Service Location</p>
             </div>
             
             <div className="bg-white p-6 rounded-2xl shadow-md border-t-4 border-orange-600 hover:shadow-lg transition-all transform hover:-translate-y-1">
               <span className="text-4xl mb-4 block">📞</span>
               <h4 className="font-bold text-gray-900 text-xl mb-2">Call Us</h4>
-              <p className="text-gray-600 leading-relaxed">+91 1800-TEERTHAM<br/>Available Mon - Sun, 8am to 8pm</p>
+              <p className="text-gray-600 leading-relaxed">+91 1800-POOJA<br/>Available Mon - Sun, 8am to 8pm</p>
             </div>
 
             <div className="bg-white p-6 rounded-2xl shadow-md border-t-4 border-orange-600 hover:shadow-lg transition-all transform hover:-translate-y-1">
               <span className="text-4xl mb-4 block">✉️</span>
               <h4 className="font-bold text-gray-900 text-xl mb-2">Email Us</h4>
-              <p className="text-gray-600 leading-relaxed">info@teertham.com<br/>support@teertham.com</p>
+              <p className="text-gray-600 leading-relaxed">info@poojaelegance.com<br/>support@poojaelegance.com</p>
             </div>
           </div>
 

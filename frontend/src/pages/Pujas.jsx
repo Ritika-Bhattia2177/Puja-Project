@@ -38,7 +38,7 @@ export default function Pujas() {
               Find the Perfect <span className="text-orange-600">Vedic Puja</span>
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Explore our comprehensive list of authentic spiritual ceremonies. Whether it is for a new home, marriage, peace, or prosperity, Teertham connects you with genuine traditions and expert pandits.
+              Explore our comprehensive list of authentic spiritual ceremonies. Whether it is for a new home, marriage, peace, or prosperity, Pooja Elegance connects you with genuine traditions and expert pandits.
             </p>
           </div>
         </section>
@@ -90,7 +90,7 @@ export default function Pujas() {
         <section className="py-20 bg-white border-t border-gray-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900 mb-2">Why Book Your Puja With Teertham?</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-2">Why Book Your Puja With Pooja Elegance?</h2>
               <div className="w-20 h-1 bg-orange-500 mx-auto rounded-full mt-4"></div>
             </div>
             

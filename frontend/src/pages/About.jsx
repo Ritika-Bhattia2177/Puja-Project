@@ -67,7 +67,7 @@ export default function About() {
               <p className="text-lg text-gray-600 leading-relaxed">
                 In today's fast-paced contemporary world, staying connected to our spiritual roots can be challenging. Finding authentic samagri, seeking out knowledgeable pandits, and organizing rituals often becomes a stressful logistical task rather than a peaceful spiritual experience. 
                 <br/><br/>
-                Teertham was founded with a single, clear vision: <strong>To bridge the gap between modern lifestyles and ancient traditions.</strong> We want every household to experience the divine energy and positivity of Vedic rituals without the hassle of unorganized planning.
+                Pooja Elegance was founded with a single, clear vision: <strong>To bridge the gap between modern lifestyles and ancient traditions.</strong> We want every household to experience the divine energy and positivity of Vedic rituals without the hassle of unorganized planning.
               </p>
             </div>
 
@@ -162,7 +162,7 @@ export default function About() {
             
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 relative z-10">Experience the Divine Assuarance</h2>
             <p className="text-orange-100 text-lg mb-10 max-w-2xl mx-auto relative z-10">
-              Join the Teertham family and let us bring peace, prosperity, and divine blessings directly to your home with complete authenticity.
+              Join the Pooja Elegance family and let us bring peace, prosperity, and divine blessings directly to your home with complete authenticity.
             </p>
             <button 
               onClick={() => window.dispatchEvent(new Event('open-booking-modal'))}

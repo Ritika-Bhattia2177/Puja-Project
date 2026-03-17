@@ -1,11 +1,11 @@
 export default function Footer() {
   return (
     <footer className="bg-gray-50 text-gray-800">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-3 mb-2">
           {/* Brand */}
           <div>
-            <h2 className="text-2xl font-bold text-orange-600 mb-4">🙏 Puja Hub</h2>
+            <h2 className="text-2xl font-bold text-orange-600 mb-2">🙏 Pooja Elegance</h2>
             <p className="text-gray-600">
               Your trusted platform for authentic puja services and spiritual guidance
             </p>
@@ -13,8 +13,8 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-lg font-bold text-gray-900 mb-4">Quick Links</h3>
-            <ul className="space-y-2">
+            <h3 className="text-lg font-bold text-gray-900 mb-2">Quick Links</h3>
+            <ul className="space-y-1">
               <li><a href="#home" className="text-gray-600 hover:text-orange-600 transition">Home</a></li>
               <li><a href="#categories" className="text-gray-600 hover:text-orange-600 transition">Categories</a></li>
               <li><a href="#samagri" className="text-gray-600 hover:text-orange-600 transition">Samagri</a></li>
@@ -24,8 +24,8 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h3 className="text-lg font-bold text-gray-900 mb-4">Services</h3>
-            <ul className="space-y-2">
+            <h3 className="text-lg font-bold text-gray-900 mb-2">Services</h3>
+            <ul className="space-y-1">
               <li><a href="#" className="text-gray-600 hover:text-orange-600 transition">Book a Puja</a></li>
               <li><a href="#" className="text-gray-600 hover:text-orange-600 transition">Find Priests</a></li>
               <li><a href="#" className="text-gray-600 hover:text-orange-600 transition">Buy Samagri</a></li>
@@ -35,10 +35,10 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-lg font-bold text-gray-900 mb-4">Contact Us</h3>
-            <ul className="space-y-2 text-gray-600">
-              <li>📧 info@pujahub.com</li>
-              <li>📞 1-800-PUJA-HUB</li>
+            <h3 className="text-lg font-bold text-gray-900 mb-2">Contact Us</h3>
+            <ul className="space-y-1 text-gray-600">
+              <li>📧 info@poojaelegance.com</li>
+              <li>📞 1800-POOJA</li>
               <li>📍 All India Service</li>
               <li>🕐 24/7 Support</li>
             </ul>
@@ -46,8 +46,8 @@ export default function Footer() {
         </div>
 
         {/* Divider */}
-        <div className="border-t border-gray-200 py-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+        <div className="border-t border-gray-200 py-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 items-center">
             {/* Social Media */}
             <div className="flex gap-4 justify-center md:justify-start">
               <a href="#" className="text-gray-600 hover:text-orange-600 transition">
@@ -83,8 +83,8 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="text-center text-gray-500 text-sm border-t border-gray-200 pt-8">
-          <p>&copy; 2024 Puja Hub. All rights reserved. Bringing spirituality closer to you.</p>
+        <div className="text-center text-gray-500 text-sm border-t border-gray-200 pt-4">
+          <p>&copy; 2024 Pooja Elegance. All rights reserved. Bringing spirituality closer to you.</p>
         </div>
       </div>
     </footer>
